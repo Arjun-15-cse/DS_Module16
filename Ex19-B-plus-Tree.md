@@ -90,4 +90,4 @@ public class FrontMiddleBackQueue {
 <img width="955" height="552" alt="image" src="https://github.com/user-attachments/assets/6d3f222c-f8e2-44d9-bf28-9520954fcf71" />
 
 ## result:
-Thus, the Java program to generate a bitonic sequence of length N from [L, R] is implemented successfully.
+Thus, the Java implementation of FrontMiddleBackQueue is completed and verified successfully.
